@@ -1,0 +1,7 @@
+project_id = "cslodcpkkawtlamxmgte"
+
+[functions.send-notification-email]
+verify_jwt = false
+
+[functions.calculate-carbon-pricing]
+verify_jwt = false
